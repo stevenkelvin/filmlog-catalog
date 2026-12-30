@@ -1,0 +1,437 @@
+{
+  "version": 2,
+  "entries": [
+    {
+      "brand": "Kodak",
+      "name": "Gold 200",
+      "image": "images/kodak-gold-200.jpg",
+      "type": "colorNegative",
+      "process": "C-41",
+      "iso": 200,
+      "formats": ["135"]
+    },
+    {
+      "brand": "Kodak",
+      "name": "ColorPlus 200",
+      "image": "images/kodak-colorplus-200.jpg",
+      "type": "colorNegative",
+      "process": "C-41",
+      "iso": 200,
+      "formats": ["135"]
+    },
+    {
+      "brand": "Kodak",
+      "name": "UltraMax 400",
+      "image": "images/kodak-ultramax-400.jpg",
+      "type": "colorNegative",
+      "process": "C-41",
+      "iso": 400,
+      "formats": ["135"]
+    },
+    {
+      "brand": "Kodak",
+      "name": "Portra 160",
+      "image": "images/kodak-portra-160.jpg",
+      "type": "colorNegative",
+      "process": "C-41",
+      "iso": 160,
+      "formats": ["135", "120"]
+    },
+    {
+      "brand": "Kodak",
+      "name": "Portra 400",
+      "image": "images/kodak-portra-400.jpg",
+      "type": "colorNegative",
+      "process": "C-41",
+      "iso": 400,
+      "formats": ["135", "120"]
+    },
+    {
+      "brand": "Kodak",
+      "name": "Portra 800",
+      "image": "images/kodak-portra-800.jpg",
+      "type": "colorNegative",
+      "process": "C-41",
+      "iso": 800,
+      "formats": ["135", "120"]
+    },
+    {
+      "brand": "Kodak",
+      "name": "Ektar 100",
+      "image": "images/kodak-ektar-100.jpg",
+      "type": "colorNegative",
+      "process": "C-41",
+      "iso": 100,
+      "formats": ["135", "120"]
+    },
+    {
+      "brand": "Kodak",
+      "name": "Ektachrome E100",
+      "image": "images/kodak-ektachrome-e100.jpg",
+      "type": "slide",
+      "process": "E-6",
+      "iso": 100,
+      "formats": ["135", "120"]
+    },
+    {
+      "brand": "Kodak",
+      "name": "Tri-X 400",
+      "image": "images/kodak-tri-x-400.jpg",
+      "type": "bw",
+      "process": "B&W",
+      "iso": 400,
+      "formats": ["135", "120"]
+    },
+    {
+      "brand": "Kodak",
+      "name": "T-MAX 100",
+      "image": "images/kodak-t-max-100.jpg",
+      "type": "bw",
+      "process": "B&W",
+      "iso": 100,
+      "formats": ["135", "120"]
+    },
+    {
+      "brand": "Kodak",
+      "name": "T-MAX 400",
+      "image": "images/kodak-t-max-400.jpg",
+      "type": "bw",
+      "process": "B&W",
+      "iso": 400,
+      "formats": ["135", "120"]
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "Fujicolor C200",
+      "image": "images/fujifilm-fujicolor-c200.jpg",
+      "type": "colorNegative",
+      "process": "C-41",
+      "iso": 200,
+      "formats": ["135"]
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "Superia X-TRA 400",
+      "image": "images/fujifilm-superia-x-tra-400.jpg",
+      "type": "colorNegative",
+      "process": "C-41",
+      "iso": 400,
+      "formats": ["135"]
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "Velvia 50",
+      "image": "images/fujifilm-velvia-50.jpg",
+      "type": "slide",
+      "process": "E-6",
+      "iso": 50,
+      "formats": ["135", "120"]
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "Velvia 100",
+      "image": "images/fujifilm-velvia-100.jpg",
+      "type": "slide",
+      "process": "E-6",
+      "iso": 100,
+      "formats": ["135", "120"]
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "Provia 100F",
+      "image": "images/fujifilm-provia-100f.jpg",
+      "type": "slide",
+      "process": "E-6",
+      "iso": 100,
+      "formats": ["135", "120"]
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "Acros 100 II",
+      "image": "images/fujifilm-acros-100-ii.jpg",
+      "type": "bw",
+      "process": "B&W",
+      "iso": 100,
+      "formats": ["135", "120"]
+    },
+    {
+      "brand": "Ilford",
+      "name": "HP5 Plus 400",
+      "image": "images/ilford-hp5-plus-400.jpg",
+      "type": "bw",
+      "process": "B&W",
+      "iso": 400,
+      "formats": ["135", "120"]
+    },
+    {
+      "brand": "Ilford",
+      "name": "FP4 Plus 125",
+      "image": "images/ilford-fp4-plus-125.jpg",
+      "type": "bw",
+      "process": "B&W",
+      "iso": 125,
+      "formats": ["135", "120"]
+    },
+    {
+      "brand": "Ilford",
+      "name": "Pan F Plus 50",
+      "image": "images/ilford-pan-f-plus-50.jpg",
+      "type": "bw",
+      "process": "B&W",
+      "iso": 50,
+      "formats": ["135", "120"]
+    },
+    {
+      "brand": "Ilford",
+      "name": "Delta 100",
+      "image": "images/ilford-delta-100.jpg",
+      "type": "bw",
+      "process": "B&W",
+      "iso": 100,
+      "formats": ["135", "120"]
+    },
+    {
+      "brand": "Ilford",
+      "name": "Delta 400",
+      "image": "images/ilford-delta-400.jpg",
+      "type": "bw",
+      "process": "B&W",
+      "iso": 400,
+      "formats": ["135", "120"]
+    },
+    {
+      "brand": "Ilford",
+      "name": "Delta 3200",
+      "image": "images/ilford-delta-3200.jpg",
+      "type": "bw",
+      "process": "B&W",
+      "iso": 3200,
+      "formats": ["135", "120"]
+    },
+    {
+      "brand": "Ilford",
+      "name": "XP2 Super 400",
+      "image": "images/ilford-xp2-super-400.jpg",
+      "type": "bw",
+      "process": "C-41",
+      "iso": 400,
+      "formats": ["135", "120"]
+    },
+    {
+      "brand": "Kentmere",
+      "name": "Pan 100",
+      "image": "images/kentmere-pan-100.jpg",
+      "type": "bw",
+      "process": "B&W",
+      "iso": 100,
+      "formats": ["135", "120"]
+    },
+    {
+      "brand": "Kentmere",
+      "name": "Pan 400",
+      "image": "images/kentmere-pan-400.jpg",
+      "type": "bw",
+      "process": "B&W",
+      "iso": 400,
+      "formats": ["135", "120"]
+    },
+    {
+      "brand": "CineStill",
+      "name": "50D",
+      "image": "images/cinestill-50d.jpg",
+      "type": "colorNegative",
+      "process": "C-41",
+      "iso": 50,
+      "formats": ["135", "120"]
+    },
+    {
+      "brand": "CineStill",
+      "name": "400D",
+      "image": "images/cinestill-400d.jpg",
+      "type": "colorNegative",
+      "process": "C-41",
+      "iso": 400,
+      "formats": ["135", "120"]
+    },
+    {
+      "brand": "CineStill",
+      "name": "800T",
+      "image": "images/cinestill-800t.jpg",
+      "type": "colorNegative",
+      "process": "C-41",
+      "iso": 800,
+      "formats": ["135", "120"]
+    },
+    {
+      "brand": "Lomography",
+      "name": "Color Negative 400",
+      "image": "images/lomography-color-negative-400.jpg",
+      "type": "colorNegative",
+      "process": "C-41",
+      "iso": 400,
+      "formats": ["135", "120"]
+    },
+    {
+      "brand": "Lomography",
+      "name": "Color Negative 800",
+      "image": "images/lomography-color-negative-800.jpg",
+      "type": "colorNegative",
+      "process": "C-41",
+      "iso": 800,
+      "formats": ["135", "120"]
+    },
+    {
+      "brand": "Foma",
+      "name": "Fomapan 100 Classic",
+      "image": "images/foma-fomapan-100-classic.jpg",
+      "type": "bw",
+      "process": "B&W",
+      "iso": 100,
+      "formats": ["135", "120"]
+    },
+    {
+      "brand": "Foma",
+      "name": "Fomapan 400 Action",
+      "image": "images/foma-fomapan-400-action.jpg",
+      "type": "bw",
+      "process": "B&W",
+      "iso": 400,
+      "formats": ["135", "120"]
+    },
+    {
+      "brand": "Shanghai",
+      "name": "GP3 100",
+      "image": "images/shanghai-gp3-100.jpg",
+      "type": "bw",
+      "process": "B&W",
+      "iso": 100,
+      "formats": ["135", "120"]
+    },
+    {
+      "brand": "Mr. Negative",
+      "name": "700S",
+      "image": "images/mr-negative-700s.jpg",
+      "type": "colorNegative",
+      "process": "C-41",
+      "iso": 800,
+      "formats": ["135"]
+    },
+    {
+      "brand": "Mr. Negative",
+      "name": "Secret Sauce",
+      "image": "images/mr-negative-secret-sauce.jpg",
+      "type": "colorNegative",
+      "process": "C-41",
+      "iso": 100,
+      "formats": ["135"]
+    },
+    {
+      "brand": "Mr. Negative",
+      "name": "Silver Screen Negative 200",
+      "image": "images/mr-negative-silver-screen-negative-200.jpg",
+      "type": "colorNegative",
+      "process": "C-41",
+      "iso": 200,
+      "formats": ["135"]
+    },
+    {
+      "brand": "Mr. Negative",
+      "name": "Tattoo Flash 200",
+      "image": "images/mr-negative-tattoo-flash-200.jpg",
+      "type": "colorNegative",
+      "process": "C-41",
+      "iso": 200,
+      "formats": ["135"]
+    },
+    {
+      "brand": "Mr. Negative",
+      "name": "Born To Lose 200",
+      "image": "images/mr-negative-born-to-lose-200.jpg",
+      "type": "colorNegative",
+      "process": "C-41",
+      "iso": 200,
+      "formats": ["135"]
+    },
+    {
+      "brand": "Mr. Negative",
+      "name": "Same Same But Different 400",
+      "image": "images/mr-negative-same-same-but-different-400.jpg",
+      "type": "colorNegative",
+      "process": "C-41",
+      "iso": 400,
+      "formats": ["135"]
+    },
+    {
+      "brand": "Mr. Negative",
+      "name": "Zombie 400",
+      "image": "images/mr-negative-zombie-400.jpg",
+      "type": "colorNegative",
+      "process": "C-41",
+      "iso": 400,
+      "formats": ["135"]
+    },
+    {
+      "brand": "Mr. Negative",
+      "name": "Fragile 400",
+      "image": "images/mr-negative-fragile-400.jpg",
+      "type": "colorNegative",
+      "process": "C-41",
+      "iso": 400,
+      "formats": ["135"]
+    },
+    {
+      "brand": "Mr. Negative",
+      "name": "Arcade 400",
+      "image": "images/mr-negative-arcade-400.jpg",
+      "type": "colorNegative",
+      "process": "C-41",
+      "iso": 400,
+      "formats": ["135"]
+    },
+    {
+      "brand": "Mr. Negative",
+      "name": "Cult Classic 800",
+      "image": "images/mr-negative-cult-classic-800.jpg",
+      "type": "colorNegative",
+      "process": "C-41",
+      "iso": 800,
+      "formats": ["135"]
+    },
+    {
+      "brand": "Mr. Negative",
+      "name": "Push It 1600",
+      "image": "images/mr-negative-push-it-1600.jpg",
+      "type": "colorNegative",
+      "process": "C-41",
+      "iso": 1600,
+      "formats": ["135"]
+    },
+    {
+      "brand": "Mr. Negative",
+      "name": "Cash Only 100",
+      "image": "images/mr-negative-cash-only-100.jpg",
+      "type": "bw",
+      "process": "B&W",
+      "iso": 100,
+      "formats": ["135"]
+    },
+    {
+      "brand": "Mr. Negative",
+      "name": "Black Cat 400",
+      "image": "images/mr-negative-black-cat-400.jpg",
+      "type": "bw",
+      "process": "B&W",
+      "iso": 400,
+      "formats": ["135"]
+    },
+    {
+      "brand": "Mr. Negative",
+      "name": "Parental Advisory 400",
+      "image": "images/mr-negative-parental-advisory-400.jpg",
+      "type": "bw",
+      "process": "B&W",
+      "iso": 400,
+      "formats": ["135"]
+    }
+  ]
+}

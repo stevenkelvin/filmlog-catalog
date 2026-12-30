@@ -1,0 +1,76 @@
+{
+  "entries": [
+    {
+      "name": "Canon AE-1",
+      "format": "135"
+    },
+    {
+      "name": "Canon AE-1 Program",
+      "format": "135"
+    },
+    {
+      "name": "Pentax K1000",
+      "format": "135"
+    },
+    {
+      "name": "Pentax ME Super",
+      "format": "135"
+    },
+    {
+      "name": "Olympus OM-1",
+      "format": "135"
+    },
+    {
+      "name": "Olympus OM-2",
+      "format": "135"
+    },
+    {
+      "name": "Olympus mju-II",
+      "format": "135"
+    },
+    {
+      "name": "Nikon FM2",
+      "format": "135"
+    },
+    {
+      "name": "Nikon F3",
+      "format": "135"
+    },
+    {
+      "name": "Minolta X-700",
+      "format": "135"
+    },
+    {
+      "name": "Contax T2",
+      "format": "135"
+    },
+    {
+      "name": "Leica M6",
+      "format": "135"
+    },
+    {
+      "name": "Ricoh GR1",
+      "format": "135"
+    },
+    {
+      "name": "Yashica Mat-124G",
+      "format": "120"
+    },
+    {
+      "name": "Mamiya RB67",
+      "format": "120"
+    },
+    {
+      "name": "Pentax 67",
+      "format": "120"
+    },
+    {
+      "name": "Hasselblad 500C/M",
+      "format": "120"
+    },
+    {
+      "name": "Rolleiflex 2.8F",
+      "format": "120"
+    }
+  ]
+}
