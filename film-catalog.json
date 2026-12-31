@@ -1,9 +1,5 @@
 {
-<<<<<<< Updated upstream
-  "version": 3,
-=======
   "version": 4,
->>>>>>> Stashed changes
   "entries": [
     {
       "brand": "Kodak",
@@ -558,13 +554,10 @@
       "type": "bw",
       "process": "B&W",
       "iso": 400,
-<<<<<<< Updated upstream
       "formats": ["135"]
-=======
       "formats": [
         "135"
       ]
->>>>>>> Stashed changes
     },
     {
       "brand": "FilmNeverDie",
@@ -573,13 +566,10 @@
       "type": "colorNegative",
       "process": "C-41",
       "iso": 400,
-<<<<<<< Updated upstream
       "formats": ["135"]
-=======
       "formats": [
         "135"
       ]
->>>>>>> Stashed changes
     },
     {
       "brand": "FilmNeverDie",
@@ -588,13 +578,10 @@
       "type": "colorNegative",
       "process": "C-41",
       "iso": 200,
-<<<<<<< Updated upstream
       "formats": ["135"]
-=======
       "formats": [
         "135"
       ]
->>>>>>> Stashed changes
     },
     {
       "brand": "FilmNeverDie",
@@ -603,13 +590,10 @@
       "type": "colorNegative",
       "process": "C-41",
       "iso": 800,
-<<<<<<< Updated upstream
       "formats": ["135"]
-=======
       "formats": [
         "135"
       ]
->>>>>>> Stashed changes
     },
     {
       "brand": "FilmNeverDie",
@@ -618,13 +602,10 @@
       "type": "bw",
       "process": "B&W",
       "iso": 400,
-<<<<<<< Updated upstream
       "formats": ["135"]
-=======
       "formats": [
         "135"
       ]
->>>>>>> Stashed changes
     },
     {
       "brand": "FilmNeverDie",
@@ -633,13 +614,10 @@
       "type": "colorNegative",
       "process": "C-41",
       "iso": 100,
-<<<<<<< Updated upstream
       "formats": ["135"]
-=======
       "formats": [
         "135"
       ]
->>>>>>> Stashed changes
     },
     {
       "brand": "FilmNeverDie",
@@ -648,9 +626,7 @@
       "type": "colorNegative",
       "process": "ECN-2",
       "iso": 250,
-<<<<<<< Updated upstream
       "formats": ["135"]
-=======
       "formats": [
         "135"
       ]
@@ -3713,7 +3689,6 @@
       "formats": [
         "135"
       ]
->>>>>>> Stashed changes
     }
   ]
 }
